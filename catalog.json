@@ -4,31 +4,31 @@
     "version": "61273c64"
   },
   "products": [
-    { "id": 1, "name": "Football Pro", "category": "sports", "price": 1200.50, "stock": 10, "rating": 4.5 },
-    { "id": 2, "name": "Tennis Racket X", "category": "sports", "price": 3400.75, "stock": 5, "rating": 4.7 },
-    { "id": 3, "name": "Cricket Bat Elite", "category": "sports", "price": 5500.00, "stock": 8, "rating": 4.6 },
-    { "id": 4, "name": "Basketball Standard", "category": "sports", "price": 1500.00, "stock": 12, "rating": 4.3 },
-    { "id": 5, "name": "Badminton Kit", "category": "sports", "price": 2200.40, "stock": 9, "rating": 4.4 },
-    { "id": 6, "name": "Yoga Mat Premium", "category": "sports", "price": 800.62, "stock": 20, "rating": 4.8 },
+    { "id": prod-61273c64-001, "name": "Football Pro", "category": "sports", "price": 1200.50, "stock": 10, "rating": 4.5 },
+    { "id": prod-61273c64-002, "name": "Tennis Racket X", "category": "sports", "price": 3400.75, "stock": 5, "rating": 4.7 },
+    { "id": prod-61273c64-003, "name": "Cricket Bat Elite", "category": "sports", "price": 5500.00, "stock": 8, "rating": 4.6 },
+    { "id": prod-61273c64-004, "name": "Basketball Standard", "category": "sports", "price": 1500.00, "stock": 12, "rating": 4.3 },
+    { "id": prod-61273c64-005, "name": "Badminton Kit", "category": "sports", "price": 2200.40, "stock": 9, "rating": 4.4 },
+    { "id": prod-61273c64-006, "name": "Yoga Mat Premium", "category": "sports", "price": 800.62, "stock": 20, "rating": 4.8 },
 
-    { "id": 7, "name": "Smartphone Z1", "category": "electronics", "price": 25000.00, "stock": 15, "rating": 4.6 },
-    { "id": 8, "name": "Bluetooth Speaker", "category": "electronics", "price": 3200.00, "stock": 25, "rating": 4.4 },
-    { "id": 9, "name": "Wireless Mouse", "category": "electronics", "price": 750.00, "stock": 40, "rating": 4.2 },
-    { "id": 10, "name": "Mechanical Keyboard", "category": "electronics", "price": 4500.00, "stock": 18, "rating": 4.7 },
-    { "id": 11, "name": "Laptop Pro 15", "category": "electronics", "price": 65000.00, "stock": 6, "rating": 4.8 },
+    { "id": prod-61273c64-007, "name": "Smartphone Z1", "category": "electronics", "price": 25000.00, "stock": 15, "rating": 4.6 },
+    { "id": prod-61273c64-008, "name": "Bluetooth Speaker", "category": "electronics", "price": 3200.00, "stock": 25, "rating": 4.4 },
+    { "id": prod-61273c64-009, "name": "Wireless Mouse", "category": "electronics", "price": 750.00, "stock": 40, "rating": 4.2 },
+    { "id": prod-61273c64-010, "name": "Mechanical Keyboard", "category": "electronics", "price": 4500.00, "stock": 18, "rating": 4.7 },
+    { "id": prod-61273c64-011, "name": "Laptop Pro 15", "category": "electronics", "price": 65000.00, "stock": 6, "rating": 4.8 },
 
-    { "id": 12, "name": "Men's Jacket", "category": "fashion", "price": 2800.00, "stock": 14, "rating": 4.3 },
-    { "id": 13, "name": "Women's Handbag", "category": "fashion", "price": 5200.00, "stock": 10, "rating": 4.5 },
-    { "id": 14, "name": "Running Shoes", "category": "fashion", "price": 3500.00, "stock": 16, "rating": 4.6 },
-    { "id": 15, "name": "Sunglasses Classic", "category": "fashion", "price": 1500.00, "stock": 30, "rating": 4.1 },
+    { "id": prod-61273c64-012, "name": "Men's Jacket", "category": "fashion", "price": 2800.00, "stock": 14, "rating": 4.3 },
+    { "id": prod-61273c64-013, "name": "Women's Handbag", "category": "fashion", "price": 5200.00, "stock": 10, "rating": 4.5 },
+    { "id": prod-61273c64-014, "name": "Running Shoes", "category": "fashion", "price": 3500.00, "stock": 16, "rating": 4.6 },
+    { "id": prod-61273c64-015, "name": "Sunglasses Classic", "category": "fashion", "price": 1500.00, "stock": 30, "rating": 4.1 },
 
-    { "id": 16, "name": "Office Chair", "category": "home", "price": 7000.00, "stock": 7, "rating": 4.4 },
-    { "id": 17, "name": "Coffee Maker", "category": "home", "price": 4500.00, "stock": 11, "rating": 4.2 },
-    { "id": 18, "name": "Air Purifier", "category": "home", "price": 9000.00, "stock": 5, "rating": 4.6 },
-    { "id": 19, "name": "LED Lamp", "category": "home", "price": 1200.00, "stock": 20, "rating": 4.3 },
+    { "id": prod-61273c64-016, "name": "Office Chair", "category": "home", "price": 7000.00, "stock": 7, "rating": 4.4 },
+    { "id": prod-61273c64-017, "name": "Coffee Maker", "category": "home", "price": 4500.00, "stock": 11, "rating": 4.2 },
+    { "id": prod-61273c64-018, "name": "Air Purifier", "category": "home", "price": 9000.00, "stock": 5, "rating": 4.6 },
+    { "id": prod-61273c64-019, "name": "LED Lamp", "category": "home", "price": 1200.00, "stock": 20, "rating": 4.3 },
 
-    { "id": 20, "name": "Cookware Set", "category": "kitchen", "price": 6500.00, "stock": 8, "rating": 4.5 },
-    { "id": 21, "name": "Blender Max", "category": "kitchen", "price": 3800.00, "stock": 13, "rating": 4.4 }
+    { "id": prod-61273c64-020, "name": "Cookware Set", "category": "kitchen", "price": 6500.00, "stock": 8, "rating": 4.5 },
+    { "id": prod-61273c64-021, "name": "Blender Max", "category": "kitchen", "price": 3800.00, "stock": 13, "rating": 4.4 }
   ],
   "aggregations": {
     "sports": {
